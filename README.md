@@ -11,9 +11,11 @@ Copying data from several spreadsheets by hand takes time and causes mistakes.
 - Saves everything in one Excel report
 
 ## How to run
+```
 pip install -r requirements.txt
 python criar_exemplos.py
 python relatorio.py
+```
 
 Each spreadsheet needs the columns: produto, valor.
 All sample data is fictitious.
