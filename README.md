@@ -1,6 +1,11 @@
 # Excel Report Automation
 Python script that merges multiple Excel files into one report.
 
+## Live demo
+[Try it online](https://excel-report-automation-junte-planilhas.streamlit.app/)
+
+Upload .xlsx files with the columns produto and valor. Please use fictitious data only.
+
 ## The problem
 Copying data from several spreadsheets by hand takes time and causes mistakes.
 
