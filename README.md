@@ -6,6 +6,9 @@ Python script that merges multiple Excel files into one report.
 
 Upload .xlsx files with the columns produto and valor. Please use fictitious data only.
 
+## Screenshot
+![Report](relatorio.png)
+
 ## The problem
 Copying data from several spreadsheets by hand takes time and causes mistakes.
 
